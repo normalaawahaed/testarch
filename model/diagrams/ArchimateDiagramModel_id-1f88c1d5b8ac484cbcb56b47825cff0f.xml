@@ -1,4 +1,18 @@
 <archimate:ArchimateDiagramModel
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="TestView"
-    id="id-1f88c1d5b8ac484cbcb56b47825cff0f"/>
+    id="id-1f88c1d5b8ac484cbcb56b47825cff0f">
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-7cd892fd5b7d44cab896b25650cd5397">
+    <bounds
+        x="362"
+        y="461"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:BusinessObject"
+        href="BusinessObject_id-8eb25d03cf724000aa98af2eae9b1902.xml#id-8eb25d03cf724000aa98af2eae9b1902"/>
+  </children>
+</archimate:ArchimateDiagramModel>
